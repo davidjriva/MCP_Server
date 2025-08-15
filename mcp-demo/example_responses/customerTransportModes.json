@@ -1,0 +1,29 @@
+{
+    "customerTransportModesCount": 3,
+    "transportModes": [
+        {
+            "transportMode": "WAIT",
+            "alternateTransportModeKey": "",
+            "description": {
+                "french": "Attente",
+                "english": "Waiter"
+            }
+        },
+        {
+            "transportMode": "SHUTTLE",
+            "alternateTransportModeKey": "",
+            "description": {
+                "french": "Reconduire",
+                "english": "Drive back"
+            }
+        },
+        {
+            "transportMode": "DROPOFF",
+            "alternateTransportModeKey": "",
+            "description": {
+                "french": "Laisser",
+                "english": "Drop off"
+            }
+        }
+    ]
+}

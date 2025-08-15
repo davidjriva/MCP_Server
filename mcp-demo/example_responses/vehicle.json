@@ -1,0 +1,560 @@
+{
+    "isHasRecommendedMaintenance": true,
+    "isHasService": true,
+    "isHasRepair": true,
+    "isHasPromotion": false,
+    "isMockedOdometer": true,
+    "odometer": 11025,
+    "maintenancesCount": 19,
+    "maintenances": [
+        {
+            "maintenanceKey": "SFE20HE00A",
+            "id": "0",
+            "maintenanceType": "RECOMMENDED",
+            "description": {
+                "french": "2025 Civic HEV 2.0L CVT Élément d'entretien principal A",
+                "english": "2025 Civic HEV 2.0L CVT Maintenance Main Item A"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 57.72,
+                    "labor": 64.23,
+                    "total": 121.95
+                },
+                "time": {
+                    "forJob": 0.5
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "HO1000A",
+                    "description": {
+                        "french": " Élément principal A",
+                        "english": " Main Item A"
+                    }
+                },
+                {
+                    "jobCodeKey": "HO100010",
+                    "description": {
+                        "french": " -Vidanger l'huile moteur et remplacer le filtre (0W20)",
+                        "english": " -Replace engine oil and filter (0W20)"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "SFE20HEN01",
+            "id": "1",
+            "maintenanceType": "RECOMMENDED",
+            "description": {
+                "french": "2025 Civic HEV 2.0L CVT Permutation des pneus (ES #1)",
+                "english": "2025 Civic HEV 2.0L CVT Rotate tires (SI #1)"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 46.95,
+                    "total": 46.95
+                },
+                "time": {
+                    "forJob": 0.2
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "HO9N0100A",
+                    "description": {
+                        "french": "ÉLÉMENT SECONDAIRE 1",
+                        "english": "SUB-ITEM 1"
+                    }
+                },
+                {
+                    "jobCodeKey": "HO9N01005",
+                    "description": {
+                        "french": " -Permutation des pneus, vérifier l'usure et la pression",
+                        "english": " -Rotate tires, check pressure and treadwear"
+                    }
+                },
+                {
+                    "jobCodeKey": "HO90KM10",
+                    "description": {
+                        "french": " -Tous les 10,000km",
+                        "english": " -Every 10,000km"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PNBA4",
+            "id": "2",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "BALANCER 4 PNEUS                                     :64,95$",
+                "english": "BALANCER 4 PNEUS                                     :64,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.3
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PNCAMION",
+            "id": "3",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER PNEUS CAMION 20 POUCES   134,95 $",
+                "english": "POSER & BALANCER PNEUS CAMION 20 POUCES   134,95 $"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 1.0
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PNCAMIONE",
+            "id": "4",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER BALANCER  PNEUS 20 POUCES ENTREPOSE ICI   134,95$",
+                "english": "POSER BALANCER  PNEUS 20 POUCES ENTREPOSE ICI   134,95 $"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 1.0
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PNSUR",
+            "id": "5",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS 18\" &+                     :114,95$",
+                "english": "POSER & BALANCER 4 PNEUS 18\" &+                     :114,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 1.0
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PNSURE",
+            "id": "6",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS 18\" &+ ENT ICI             :114,95$",
+                "english": "POSER & BALANCER 4 PNEUS 18\" &+ ENT ICI             :114,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 1.0
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN10",
+            "id": "7",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS 15\" &-                      :89,95$",
+                "english": "POSER & BALANCER 4 PNEUS 15\" &-                      :89,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.8
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "PN120",
+                    "description": {
+                        "french": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION",
+                        "english": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN11",
+            "id": "8",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS 16\" &+                      :99,95$",
+                "english": "POSER & BALANCER 4 PNEUS 16\" &+                      :99,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.8
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "FORFAIT",
+                    "description": {
+                        "french": "    -TRAVAUX À TITRE FORFAITAIRE",
+                        "english": "    -TRAVAUX À TITRE FORFAITAIRE"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN20",
+            "id": "9",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS 15\" &-  ENTREPOSER ICI      :89,95$",
+                "english": "POSER & BALANCER 4 PNEUS 15\" &-  ENTREPOSER ICI      :89,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.8
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "PN120",
+                    "description": {
+                        "french": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION",
+                        "english": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN21",
+            "id": "10",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS 16\" &+  ENTREPOSER ICI      :99,95$",
+                "english": "POSER & BALANCER 4 PNEUS 16\" &+  ENTREPOSER ICI      :99,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.8
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "FORFAIT",
+                    "description": {
+                        "french": "    -TRAVAUX À TITRE FORFAITAIRE",
+                        "english": "    -TRAVAUX À TITRE FORFAITAIRE"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN30",
+            "id": "11",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER 4 PNEUS DÉJÀ MONTÉS ENTREPOSER ICI             :59,95$",
+                "english": "POSER 4 PNEUS DÉJÀ MONTÉS ENTREPOSER ICI             :59,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.4
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "PN120",
+                    "description": {
+                        "french": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION",
+                        "english": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN35",
+            "id": "12",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS DÉJÀ MONTÉS ENTREPOSER ICI  :59,95$",
+                "english": "POSER & BALANCER 4 PNEUS DÉJÀ MONTÉS ENTREPOSER ICI  :59,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.5
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN40",
+            "id": "13",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER 4 PNEUS DÉJÀ MONTÉS                            :59,95$",
+                "english": "POSER 4 PNEUS DÉJÀ MONTÉS                            :59,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.5
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "PN120",
+                    "description": {
+                        "french": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION",
+                        "english": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "PN60",
+            "id": "14",
+            "maintenanceType": "SERVICE",
+            "description": {
+                "french": "POSER & BALANCER 4 PNEUS DÉJÀ MONTÉS                 :59,95$",
+                "english": "POSER & BALANCER 4 PNEUS DÉJÀ MONTÉS                 :59,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.5
+                }
+            },
+            "jobCodes": [
+                {
+                    "jobCodeKey": "PN120",
+                    "description": {
+                        "french": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION",
+                        "english": "    -INSPECTER DEGRÉ D'USURE ET AJUSTER LA PRESSION"
+                    }
+                }
+            ],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "DIAGBRUIT",
+            "id": "15",
+            "maintenanceType": "REPAIR",
+            "description": {
+                "french": "DIA. BRUIT, CRAQUEMENT, TRIMS OU SILEMENT   :89,95-151,95$",
+                "english": "DIA. BRUIT, CRAQUEMENT, TRIMS OU SILEMENT   :89,95-151,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.75
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "DIAGBASE",
+            "id": "16",
+            "maintenanceType": "REPAIR",
+            "description": {
+                "french": "DIAGNOSTIC DE BASE                        : 89,95$-151,95 $",
+                "english": "DIAGNOSTIC DE BASE                        : 89,95$-151,95 $"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.75
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "DIAGCHECK",
+            "id": "17",
+            "maintenanceType": "REPAIR",
+            "description": {
+                "french": "DIA. CHECK ENGINE VOITURE SANS SYMPTOMES   :99,95-151,95$",
+                "english": "DIA. CHECK ENGINE VOITURE SANS SYMPTOMES   :99,95-151,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.8
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        },
+        {
+            "maintenanceKey": "DIAGAVANCE",
+            "id": "18",
+            "maintenanceType": "REPAIR",
+            "description": {
+                "french": "DIA. AVANCE CHECK ENGINE ET VÉHICULE PROBLEME :99,95-151,95$",
+                "english": "DIA. AVANCE CHECK ENGINE ET VÉHICULE PROBLEME :99,95-151,95$"
+            },
+            "promotionRange": {},
+            "isServiceTable": true,
+            "estimated": {
+                "amount": {
+                    "part": 0.0,
+                    "labor": 0.0,
+                    "total": 0.0
+                },
+                "time": {
+                    "forJob": 0.75
+                }
+            },
+            "jobCodes": [],
+            "dispatchingPriority": 50,
+            "isSelectable": true
+        }
+    ]
+}
